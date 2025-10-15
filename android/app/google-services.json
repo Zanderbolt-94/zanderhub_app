@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "685446559637",
+    "project_id": "zanderhub-a0ff7",
+    "storage_bucket": "zanderhub-a0ff7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685446559637:android:6f9ae4f6da7f8ee442289c",
+        "android_client_info": {
+          "package_name": "com.example.zanderhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNkePWq46JaxXQnJ_XZi-Ok6jQXAEVxEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
