@@ -24,7 +24,7 @@ class _LandingPageState extends State<LandingPage> {
   }
 
   // Estado que rastrea la sección activa (por defecto, Sección 1)
-  AppSection _currentSection = AppSection.toDo;
+  AppSection _currentSection = AppSection.finances;
 
   // Lista de widgets para las secciones principales (el contenido del body)
   final List<Widget> _pages = [

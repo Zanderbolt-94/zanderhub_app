@@ -2,7 +2,7 @@ name: zanderhub
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
-publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
 # The following defines the version and build number for your application.
 # A version number is three numbers separated by dots, like 1.2.43
@@ -40,6 +40,7 @@ dependencies:
   flutter_riverpod: ^3.0.3
   cloud_firestore: ^6.0.2
   intl: ^0.20.2
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   flutter_test:
@@ -57,7 +58,6 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
-
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
@@ -93,3 +93,21 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  # 1. Configuración principal (usada por iOS y como fallback en Android)
+  #    Esta es la imagen de tu logo CIRCULAR sobre el fondo AZUL oscuro.
+  image_path: "assets/icon/logo_ok_junto.png"
+
+  # 2. 💡 CONFIGURACIÓN CLAVE PARA ANDROID ADAPTATIVO (la que hace la magia)
+  #    Esto asegura que tu ícono se vea bien en todas las formas de Android.
+  #    El "fondo" es el azul oscuro.
+  adaptive_icon_background: "assets/icon/fondo_ok_azul.png" # 👈 Usa el código HEX de tu azul oscuro
+  # O si usaste una imagen PNG para el fondo:
+  # adaptive_icon_background: "assets/images/app_icon_background.png"
+
+  #    El "primer plano" es solo tu logo BLANCO sin fondo.
+  adaptive_icon_foreground: "assets/icon/logo_ok_junto.png" # 👈 Tu logo BLANCO y TRANSPARENTE

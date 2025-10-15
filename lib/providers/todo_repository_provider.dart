@@ -8,12 +8,11 @@ final todoRepositoryProvider = Provider((ref) {
 });
 
 class ToDoRepository {
-  final FirebaseFirestore _firestore;
   // Referencia a la colección 'todo_items'
   final CollectionReference _todoCollection;
 
-  ToDoRepository(this._firestore)
-    : _todoCollection = _firestore.collection('todo_items');
+  ToDoRepository(FirebaseFirestore firestore)
+    : _todoCollection = firestore.collection('todo_items');
 
   // ----------------------------------------------------
   // A. STREAM: Leer todas las tareas en tiempo real (Read)

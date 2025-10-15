@@ -21,7 +21,6 @@ class ToDoScreen extends ConsumerWidget {
     final todoItemsAsync = ref.watch(todoListStreamProvider);
     final todoRepo = ref.read(todoRepositoryProvider);
     final Color primaryColor = Colors.white; // Color de acento para fondo negro
-    final Color darkColor = Colors.black; // Color de fondo principal
 
     return Scaffold(
       backgroundColor: primaryColor,
